@@ -1,0 +1,19 @@
+{
+  "name": "GeoGlobe — 3D Geography & Mnemonic Quiz",
+  "short_name": "GeoGlobe",
+  "description": "Interactive 3D globe geography quiz with personal mnemonics, tuned for iPhone 15.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

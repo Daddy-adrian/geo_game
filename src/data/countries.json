@@ -1,0 +1,2269 @@
+[
+  {
+    "id": "PRT",
+    "name": "Portugal",
+    "continent": "Europe",
+    "cluster": "Iberian & Western Med",
+    "capital": "Lisbon",
+    "languages": [
+      "Portuguese"
+    ],
+    "lat": 39.5,
+    "lng": -8,
+    "mnemonic": ""
+  },
+  {
+    "id": "ESP",
+    "name": "Spain",
+    "continent": "Europe",
+    "cluster": "Iberian & Western Med",
+    "capital": "Madrid",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 40.4,
+    "lng": -3.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "FRA",
+    "name": "France",
+    "continent": "Europe",
+    "cluster": "Iberian & Western Med",
+    "capital": "Paris",
+    "languages": [
+      "French"
+    ],
+    "lat": 46.6,
+    "lng": 2.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "ITA",
+    "name": "Italy",
+    "continent": "Europe",
+    "cluster": "Iberian & Western Med",
+    "capital": "Rome",
+    "languages": [
+      "Italian"
+    ],
+    "lat": 42.8,
+    "lng": 12.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "CHE",
+    "name": "Switzerland",
+    "continent": "Europe",
+    "cluster": "Iberian & Western Med",
+    "capital": "Bern",
+    "languages": [
+      "German",
+      "French",
+      "Italian"
+    ],
+    "lat": 46.8,
+    "lng": 8.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "AUT",
+    "name": "Austria",
+    "continent": "Europe",
+    "cluster": "Iberian & Western Med",
+    "capital": "Vienna",
+    "languages": [
+      "German"
+    ],
+    "lat": 47.5,
+    "lng": 14.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "GBR",
+    "name": "United Kingdom",
+    "continent": "Europe",
+    "cluster": "North Sea & British Isles",
+    "capital": "London",
+    "languages": [
+      "English"
+    ],
+    "lat": 54.4,
+    "lng": -2.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "IRL",
+    "name": "Ireland",
+    "continent": "Europe",
+    "cluster": "North Sea & British Isles",
+    "capital": "Dublin",
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "lat": 53.4,
+    "lng": -8.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "ISL",
+    "name": "Iceland",
+    "continent": "Europe",
+    "cluster": "North Sea & British Isles",
+    "capital": "Reykjavik",
+    "languages": [
+      "Icelandic"
+    ],
+    "lat": 64.9,
+    "lng": -19,
+    "mnemonic": ""
+  },
+  {
+    "id": "NLD",
+    "name": "Netherlands",
+    "continent": "Europe",
+    "cluster": "North Sea & British Isles",
+    "capital": "Amsterdam",
+    "languages": [
+      "Dutch"
+    ],
+    "lat": 52.1,
+    "lng": 5.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "BEL",
+    "name": "Belgium",
+    "continent": "Europe",
+    "cluster": "North Sea & British Isles",
+    "capital": "Brussels",
+    "languages": [
+      "Dutch",
+      "French",
+      "German"
+    ],
+    "lat": 50.5,
+    "lng": 4.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "LUX",
+    "name": "Luxembourg",
+    "continent": "Europe",
+    "cluster": "North Sea & British Isles",
+    "capital": "Luxembourg City",
+    "languages": [
+      "Luxembourgish",
+      "French",
+      "German"
+    ],
+    "lat": 49.8,
+    "lng": 6.1,
+    "mnemonic": ""
+  },
+  {
+    "id": "NOR",
+    "name": "Norway",
+    "continent": "Europe",
+    "cluster": "Baltic & Nordic",
+    "capital": "Oslo",
+    "languages": [
+      "Norwegian"
+    ],
+    "lat": 61.5,
+    "lng": 8.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "SWE",
+    "name": "Sweden",
+    "continent": "Europe",
+    "cluster": "Baltic & Nordic",
+    "capital": "Stockholm",
+    "languages": [
+      "Swedish"
+    ],
+    "lat": 62,
+    "lng": 15,
+    "mnemonic": ""
+  },
+  {
+    "id": "FIN",
+    "name": "Finland",
+    "continent": "Europe",
+    "cluster": "Baltic & Nordic",
+    "capital": "Helsinki",
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ],
+    "lat": 64,
+    "lng": 26,
+    "mnemonic": ""
+  },
+  {
+    "id": "DNK",
+    "name": "Denmark",
+    "continent": "Europe",
+    "cluster": "Baltic & Nordic",
+    "capital": "Copenhagen",
+    "languages": [
+      "Danish"
+    ],
+    "lat": 56.2,
+    "lng": 9.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "EST",
+    "name": "Estonia",
+    "continent": "Europe",
+    "cluster": "Baltic & Nordic",
+    "capital": "Tallinn",
+    "languages": [
+      "Estonian"
+    ],
+    "lat": 58.6,
+    "lng": 25,
+    "mnemonic": ""
+  },
+  {
+    "id": "LVA",
+    "name": "Latvia",
+    "continent": "Europe",
+    "cluster": "Baltic & Nordic",
+    "capital": "Riga",
+    "languages": [
+      "Latvian"
+    ],
+    "lat": 56.9,
+    "lng": 24.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "LTU",
+    "name": "Lithuania",
+    "continent": "Europe",
+    "cluster": "Baltic & Nordic",
+    "capital": "Vilnius",
+    "languages": [
+      "Lithuanian"
+    ],
+    "lat": 55.2,
+    "lng": 23.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "DEU",
+    "name": "Germany",
+    "continent": "Europe",
+    "cluster": "Central Europe",
+    "capital": "Berlin",
+    "languages": [
+      "German"
+    ],
+    "lat": 51.2,
+    "lng": 10.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "POL",
+    "name": "Poland",
+    "continent": "Europe",
+    "cluster": "Central Europe",
+    "capital": "Warsaw",
+    "languages": [
+      "Polish"
+    ],
+    "lat": 51.9,
+    "lng": 19.1,
+    "mnemonic": ""
+  },
+  {
+    "id": "CZE",
+    "name": "Czechia",
+    "continent": "Europe",
+    "cluster": "Central Europe",
+    "capital": "Prague",
+    "languages": [
+      "Czech"
+    ],
+    "lat": 49.8,
+    "lng": 15.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "SVK",
+    "name": "Slovakia",
+    "continent": "Europe",
+    "cluster": "Central Europe",
+    "capital": "Bratislava",
+    "languages": [
+      "Slovak"
+    ],
+    "lat": 48.7,
+    "lng": 19.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "HUN",
+    "name": "Hungary",
+    "continent": "Europe",
+    "cluster": "Central Europe",
+    "capital": "Budapest",
+    "languages": [
+      "Hungarian"
+    ],
+    "lat": 47.2,
+    "lng": 19.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "SVN",
+    "name": "Slovenia",
+    "continent": "Europe",
+    "cluster": "Central Europe",
+    "capital": "Ljubljana",
+    "languages": [
+      "Slovene"
+    ],
+    "lat": 46.1,
+    "lng": 14.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "HRV",
+    "name": "Croatia",
+    "continent": "Europe",
+    "cluster": "Balkans & Adriatic",
+    "capital": "Zagreb",
+    "languages": [
+      "Croatian"
+    ],
+    "lat": 45.1,
+    "lng": 15.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "cluster": "Balkans & Adriatic",
+    "capital": "Sarajevo",
+    "languages": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ],
+    "lat": 43.9,
+    "lng": 17.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "SRB",
+    "name": "Serbia",
+    "continent": "Europe",
+    "cluster": "Balkans & Adriatic",
+    "capital": "Belgrade",
+    "languages": [
+      "Serbian"
+    ],
+    "lat": 44,
+    "lng": 21,
+    "mnemonic": ""
+  },
+  {
+    "id": "MNE",
+    "name": "Montenegro",
+    "continent": "Europe",
+    "cluster": "Balkans & Adriatic",
+    "capital": "Podgorica",
+    "languages": [
+      "Montenegrin"
+    ],
+    "lat": 42.7,
+    "lng": 19.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "ALB",
+    "name": "Albania",
+    "continent": "Europe",
+    "cluster": "Balkans & Adriatic",
+    "capital": "Tirana",
+    "languages": [
+      "Albanian"
+    ],
+    "lat": 41.2,
+    "lng": 20.1,
+    "mnemonic": ""
+  },
+  {
+    "id": "MKD",
+    "name": "North Macedonia",
+    "continent": "Europe",
+    "cluster": "Balkans & Adriatic",
+    "capital": "Skopje",
+    "languages": [
+      "Macedonian"
+    ],
+    "lat": 41.6,
+    "lng": 21.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "GRC",
+    "name": "Greece",
+    "continent": "Europe",
+    "cluster": "Balkans & Adriatic",
+    "capital": "Athens",
+    "languages": [
+      "Greek"
+    ],
+    "lat": 39.1,
+    "lng": 21.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "BGR",
+    "name": "Bulgaria",
+    "continent": "Europe",
+    "cluster": "Eastern Europe & Black Sea",
+    "capital": "Sofia",
+    "languages": [
+      "Bulgarian"
+    ],
+    "lat": 42.7,
+    "lng": 25.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "ROU",
+    "name": "Romania",
+    "continent": "Europe",
+    "cluster": "Eastern Europe & Black Sea",
+    "capital": "Bucharest",
+    "languages": [
+      "Romanian"
+    ],
+    "lat": 45.9,
+    "lng": 25,
+    "mnemonic": ""
+  },
+  {
+    "id": "MDA",
+    "name": "Moldova",
+    "continent": "Europe",
+    "cluster": "Eastern Europe & Black Sea",
+    "capital": "Chisinau",
+    "languages": [
+      "Romanian"
+    ],
+    "lat": 47.4,
+    "lng": 28.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "UKR",
+    "name": "Ukraine",
+    "continent": "Europe",
+    "cluster": "Eastern Europe & Black Sea",
+    "capital": "Kyiv",
+    "languages": [
+      "Ukrainian"
+    ],
+    "lat": 48.4,
+    "lng": 31.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "BLR",
+    "name": "Belarus",
+    "continent": "Europe",
+    "cluster": "Eastern Europe & Black Sea",
+    "capital": "Minsk",
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "lat": 53.7,
+    "lng": 27.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "RUS",
+    "name": "Russia",
+    "continent": "Europe",
+    "cluster": "Eastern Europe & Black Sea",
+    "capital": "Moscow",
+    "languages": [
+      "Russian"
+    ],
+    "lat": 61.5,
+    "lng": 95,
+    "mnemonic": ""
+  },
+  {
+    "id": "GEO",
+    "name": "Georgia",
+    "continent": "Asia",
+    "cluster": "Caucasus & Black Sea",
+    "capital": "Tbilisi",
+    "languages": [
+      "Georgian"
+    ],
+    "lat": 42.3,
+    "lng": 43.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "ARM",
+    "name": "Armenia",
+    "continent": "Asia",
+    "cluster": "Caucasus & Black Sea",
+    "capital": "Yerevan",
+    "languages": [
+      "Armenian"
+    ],
+    "lat": 40.1,
+    "lng": 45,
+    "mnemonic": ""
+  },
+  {
+    "id": "AZE",
+    "name": "Azerbaijan",
+    "continent": "Asia",
+    "cluster": "Caucasus & Black Sea",
+    "capital": "Baku",
+    "languages": [
+      "Azerbaijani"
+    ],
+    "lat": 40.1,
+    "lng": 47.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "TUR",
+    "name": "Turkey",
+    "continent": "Asia",
+    "cluster": "Caucasus & Black Sea",
+    "capital": "Ankara",
+    "languages": [
+      "Turkish"
+    ],
+    "lat": 39,
+    "lng": 35.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "CYP",
+    "name": "Cyprus",
+    "continent": "Asia",
+    "cluster": "Caucasus & Black Sea",
+    "capital": "Nicosia",
+    "languages": [
+      "Greek",
+      "Turkish"
+    ],
+    "lat": 35.1,
+    "lng": 33.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "SYR",
+    "name": "Syria",
+    "continent": "Asia",
+    "cluster": "Levant & Mesopotamia",
+    "capital": "Damascus",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 34.8,
+    "lng": 39,
+    "mnemonic": ""
+  },
+  {
+    "id": "LBN",
+    "name": "Lebanon",
+    "continent": "Asia",
+    "cluster": "Levant & Mesopotamia",
+    "capital": "Beirut",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 33.9,
+    "lng": 35.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "ISR",
+    "name": "Israel",
+    "continent": "Asia",
+    "cluster": "Levant & Mesopotamia",
+    "capital": "Jerusalem",
+    "languages": [
+      "Hebrew"
+    ],
+    "lat": 31.5,
+    "lng": 34.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "PSE",
+    "name": "Palestine",
+    "continent": "Asia",
+    "cluster": "Levant & Mesopotamia",
+    "capital": "Ramallah",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 31.9,
+    "lng": 35.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "JOR",
+    "name": "Jordan",
+    "continent": "Asia",
+    "cluster": "Levant & Mesopotamia",
+    "capital": "Amman",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 31.2,
+    "lng": 36.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "IRQ",
+    "name": "Iraq",
+    "continent": "Asia",
+    "cluster": "Levant & Mesopotamia",
+    "capital": "Baghdad",
+    "languages": [
+      "Arabic",
+      "Kurdish"
+    ],
+    "lat": 33.2,
+    "lng": 43.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "SAU",
+    "name": "Saudi Arabia",
+    "continent": "Asia",
+    "cluster": "Arabian Peninsula",
+    "capital": "Riyadh",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 23.9,
+    "lng": 45.1,
+    "mnemonic": ""
+  },
+  {
+    "id": "YEM",
+    "name": "Yemen",
+    "continent": "Asia",
+    "cluster": "Arabian Peninsula",
+    "capital": "Sanaa",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 15.6,
+    "lng": 48.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "OMN",
+    "name": "Oman",
+    "continent": "Asia",
+    "cluster": "Arabian Peninsula",
+    "capital": "Muscat",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 21.5,
+    "lng": 55.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "ARE",
+    "name": "United Arab Emirates",
+    "continent": "Asia",
+    "cluster": "Arabian Peninsula",
+    "capital": "Abu Dhabi",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 23.4,
+    "lng": 53.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "QAT",
+    "name": "Qatar",
+    "continent": "Asia",
+    "cluster": "Arabian Peninsula",
+    "capital": "Doha",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 25.4,
+    "lng": 51.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "KWT",
+    "name": "Kuwait",
+    "continent": "Asia",
+    "cluster": "Arabian Peninsula",
+    "capital": "Kuwait City",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 29.3,
+    "lng": 47.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "IRN",
+    "name": "Iran",
+    "continent": "Asia",
+    "cluster": "Central Asia & Persia",
+    "capital": "Tehran",
+    "languages": [
+      "Persian"
+    ],
+    "lat": 32.4,
+    "lng": 53.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "AFG",
+    "name": "Afghanistan",
+    "continent": "Asia",
+    "cluster": "Central Asia & Persia",
+    "capital": "Kabul",
+    "languages": [
+      "Pashto",
+      "Dari"
+    ],
+    "lat": 33.9,
+    "lng": 67.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "TKM",
+    "name": "Turkmenistan",
+    "continent": "Asia",
+    "cluster": "Central Asia & Persia",
+    "capital": "Ashgabat",
+    "languages": [
+      "Turkmen"
+    ],
+    "lat": 39,
+    "lng": 59.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "UZB",
+    "name": "Uzbekistan",
+    "continent": "Asia",
+    "cluster": "Central Asia & Persia",
+    "capital": "Tashkent",
+    "languages": [
+      "Uzbek"
+    ],
+    "lat": 41.4,
+    "lng": 64.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "KAZ",
+    "name": "Kazakhstan",
+    "continent": "Asia",
+    "cluster": "Central Asia & Persia",
+    "capital": "Astana",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "lat": 48,
+    "lng": 66.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "KGZ",
+    "name": "Kyrgyzstan",
+    "continent": "Asia",
+    "cluster": "Central Asia & Persia",
+    "capital": "Bishkek",
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "lat": 41.2,
+    "lng": 74.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "TJK",
+    "name": "Tajikistan",
+    "continent": "Asia",
+    "cluster": "Central Asia & Persia",
+    "capital": "Dushanbe",
+    "languages": [
+      "Tajik"
+    ],
+    "lat": 38.9,
+    "lng": 71.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "PAK",
+    "name": "Pakistan",
+    "continent": "Asia",
+    "cluster": "South Asia",
+    "capital": "Islamabad",
+    "languages": [
+      "Urdu",
+      "English"
+    ],
+    "lat": 30.4,
+    "lng": 69.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "IND",
+    "name": "India",
+    "continent": "Asia",
+    "cluster": "South Asia",
+    "capital": "New Delhi",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "lat": 20.6,
+    "lng": 79,
+    "mnemonic": ""
+  },
+  {
+    "id": "NPL",
+    "name": "Nepal",
+    "continent": "Asia",
+    "cluster": "South Asia",
+    "capital": "Kathmandu",
+    "languages": [
+      "Nepali"
+    ],
+    "lat": 28.4,
+    "lng": 84.1,
+    "mnemonic": ""
+  },
+  {
+    "id": "BTN",
+    "name": "Bhutan",
+    "continent": "Asia",
+    "cluster": "South Asia",
+    "capital": "Thimphu",
+    "languages": [
+      "Dzongkha"
+    ],
+    "lat": 27.5,
+    "lng": 90.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "BGD",
+    "name": "Bangladesh",
+    "continent": "Asia",
+    "cluster": "South Asia",
+    "capital": "Dhaka",
+    "languages": [
+      "Bengali"
+    ],
+    "lat": 23.7,
+    "lng": 90.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "LKA",
+    "name": "Sri Lanka",
+    "continent": "Asia",
+    "cluster": "South Asia",
+    "capital": "Sri Jayawardenepura Kotte",
+    "languages": [
+      "Sinhala",
+      "Tamil"
+    ],
+    "lat": 7.9,
+    "lng": 80.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "MMR",
+    "name": "Myanmar",
+    "continent": "Asia",
+    "cluster": "Mainland Southeast Asia",
+    "capital": "Naypyidaw",
+    "languages": [
+      "Burmese"
+    ],
+    "lat": 21.9,
+    "lng": 95.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "THA",
+    "name": "Thailand",
+    "continent": "Asia",
+    "cluster": "Mainland Southeast Asia",
+    "capital": "Bangkok",
+    "languages": [
+      "Thai"
+    ],
+    "lat": 15.9,
+    "lng": 100.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "LAO",
+    "name": "Laos",
+    "continent": "Asia",
+    "cluster": "Mainland Southeast Asia",
+    "capital": "Vientiane",
+    "languages": [
+      "Lao"
+    ],
+    "lat": 19.9,
+    "lng": 102.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "VNM",
+    "name": "Vietnam",
+    "continent": "Asia",
+    "cluster": "Mainland Southeast Asia",
+    "capital": "Hanoi",
+    "languages": [
+      "Vietnamese"
+    ],
+    "lat": 14.1,
+    "lng": 108.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "KHM",
+    "name": "Cambodia",
+    "continent": "Asia",
+    "cluster": "Mainland Southeast Asia",
+    "capital": "Phnom Penh",
+    "languages": [
+      "Khmer"
+    ],
+    "lat": 12.6,
+    "lng": 105,
+    "mnemonic": ""
+  },
+  {
+    "id": "MYS",
+    "name": "Malaysia",
+    "continent": "Asia",
+    "cluster": "Maritime Southeast Asia",
+    "capital": "Kuala Lumpur",
+    "languages": [
+      "Malay"
+    ],
+    "lat": 4.2,
+    "lng": 101.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "IDN",
+    "name": "Indonesia",
+    "continent": "Asia",
+    "cluster": "Maritime Southeast Asia",
+    "capital": "Jakarta",
+    "languages": [
+      "Indonesian"
+    ],
+    "lat": -2.5,
+    "lng": 118,
+    "mnemonic": ""
+  },
+  {
+    "id": "BRN",
+    "name": "Brunei",
+    "continent": "Asia",
+    "cluster": "Maritime Southeast Asia",
+    "capital": "Bandar Seri Begawan",
+    "languages": [
+      "Malay"
+    ],
+    "lat": 4.5,
+    "lng": 114.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "PHL",
+    "name": "Philippines",
+    "continent": "Asia",
+    "cluster": "Maritime Southeast Asia",
+    "capital": "Manila",
+    "languages": [
+      "Filipino",
+      "English"
+    ],
+    "lat": 12.9,
+    "lng": 121.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "TLS",
+    "name": "Timor-Leste",
+    "continent": "Asia",
+    "cluster": "Maritime Southeast Asia",
+    "capital": "Dili",
+    "languages": [
+      "Tetum",
+      "Portuguese"
+    ],
+    "lat": -8.9,
+    "lng": 125.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "CHN",
+    "name": "China",
+    "continent": "Asia",
+    "cluster": "East Asia",
+    "capital": "Beijing",
+    "languages": [
+      "Mandarin Chinese"
+    ],
+    "lat": 35.9,
+    "lng": 104.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "MNG",
+    "name": "Mongolia",
+    "continent": "Asia",
+    "cluster": "East Asia",
+    "capital": "Ulaanbaatar",
+    "languages": [
+      "Mongolian"
+    ],
+    "lat": 46.9,
+    "lng": 103.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "PRK",
+    "name": "North Korea",
+    "continent": "Asia",
+    "cluster": "East Asia",
+    "capital": "Pyongyang",
+    "languages": [
+      "Korean"
+    ],
+    "lat": 40.3,
+    "lng": 127.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "KOR",
+    "name": "South Korea",
+    "continent": "Asia",
+    "cluster": "East Asia",
+    "capital": "Seoul",
+    "languages": [
+      "Korean"
+    ],
+    "lat": 35.9,
+    "lng": 127.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "JPN",
+    "name": "Japan",
+    "continent": "Asia",
+    "cluster": "East Asia",
+    "capital": "Tokyo",
+    "languages": [
+      "Japanese"
+    ],
+    "lat": 36.2,
+    "lng": 138.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "TWN",
+    "name": "Taiwan",
+    "continent": "Asia",
+    "cluster": "East Asia",
+    "capital": "Taipei",
+    "languages": [
+      "Mandarin Chinese"
+    ],
+    "lat": 23.7,
+    "lng": 121,
+    "mnemonic": ""
+  },
+  {
+    "id": "MAR",
+    "name": "Morocco",
+    "continent": "Africa",
+    "cluster": "Maghreb & Sahara",
+    "capital": "Rabat",
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "lat": 31.8,
+    "lng": -7.1,
+    "mnemonic": ""
+  },
+  {
+    "id": "DZA",
+    "name": "Algeria",
+    "continent": "Africa",
+    "cluster": "Maghreb & Sahara",
+    "capital": "Algiers",
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "lat": 28,
+    "lng": 1.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "TUN",
+    "name": "Tunisia",
+    "continent": "Africa",
+    "cluster": "Maghreb & Sahara",
+    "capital": "Tunis",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 33.9,
+    "lng": 9.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "LBY",
+    "name": "Libya",
+    "continent": "Africa",
+    "cluster": "Maghreb & Sahara",
+    "capital": "Tripoli",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 26.3,
+    "lng": 17.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "MRT",
+    "name": "Mauritania",
+    "continent": "Africa",
+    "cluster": "Maghreb & Sahara",
+    "capital": "Nouakchott",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 21,
+    "lng": -10.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "EGY",
+    "name": "Egypt",
+    "continent": "Africa",
+    "cluster": "Nile & Horn of Africa",
+    "capital": "Cairo",
+    "languages": [
+      "Arabic"
+    ],
+    "lat": 26.8,
+    "lng": 30.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "SDN",
+    "name": "Sudan",
+    "continent": "Africa",
+    "cluster": "Nile & Horn of Africa",
+    "capital": "Khartoum",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "lat": 15.5,
+    "lng": 30.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "SSD",
+    "name": "South Sudan",
+    "continent": "Africa",
+    "cluster": "Nile & Horn of Africa",
+    "capital": "Juba",
+    "languages": [
+      "English"
+    ],
+    "lat": 6.9,
+    "lng": 31.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "ERI",
+    "name": "Eritrea",
+    "continent": "Africa",
+    "cluster": "Nile & Horn of Africa",
+    "capital": "Asmara",
+    "languages": [
+      "Tigrinya",
+      "Arabic"
+    ],
+    "lat": 15.2,
+    "lng": 39.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "ETH",
+    "name": "Ethiopia",
+    "continent": "Africa",
+    "cluster": "Nile & Horn of Africa",
+    "capital": "Addis Ababa",
+    "languages": [
+      "Amharic"
+    ],
+    "lat": 9.1,
+    "lng": 40.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "DJI",
+    "name": "Djibouti",
+    "continent": "Africa",
+    "cluster": "Nile & Horn of Africa",
+    "capital": "Djibouti",
+    "languages": [
+      "French",
+      "Arabic"
+    ],
+    "lat": 11.8,
+    "lng": 42.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "SOM",
+    "name": "Somalia",
+    "continent": "Africa",
+    "cluster": "Nile & Horn of Africa",
+    "capital": "Mogadishu",
+    "languages": [
+      "Somali",
+      "Arabic"
+    ],
+    "lat": 5.2,
+    "lng": 46.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "SEN",
+    "name": "Senegal",
+    "continent": "Africa",
+    "cluster": "West African Coast",
+    "capital": "Dakar",
+    "languages": [
+      "French"
+    ],
+    "lat": 14.5,
+    "lng": -14.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "GMB",
+    "name": "Gambia",
+    "continent": "Africa",
+    "cluster": "West African Coast",
+    "capital": "Banjul",
+    "languages": [
+      "English"
+    ],
+    "lat": 13.4,
+    "lng": -15.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "GNB",
+    "name": "Guinea-Bissau",
+    "continent": "Africa",
+    "cluster": "West African Coast",
+    "capital": "Bissau",
+    "languages": [
+      "Portuguese"
+    ],
+    "lat": 11.8,
+    "lng": -15.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "GIN",
+    "name": "Guinea",
+    "continent": "Africa",
+    "cluster": "West African Coast",
+    "capital": "Conakry",
+    "languages": [
+      "French"
+    ],
+    "lat": 9.9,
+    "lng": -9.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "SLE",
+    "name": "Sierra Leone",
+    "continent": "Africa",
+    "cluster": "West African Coast",
+    "capital": "Freetown",
+    "languages": [
+      "English"
+    ],
+    "lat": 8.5,
+    "lng": -11.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "LBR",
+    "name": "Liberia",
+    "continent": "Africa",
+    "cluster": "West African Coast",
+    "capital": "Monrovia",
+    "languages": [
+      "English"
+    ],
+    "lat": 6.4,
+    "lng": -9.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "CIV",
+    "name": "Côte d'Ivoire",
+    "continent": "Africa",
+    "cluster": "West African Coast",
+    "capital": "Yamoussoukro",
+    "languages": [
+      "French"
+    ],
+    "lat": 7.5,
+    "lng": -5.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "MLI",
+    "name": "Mali",
+    "continent": "Africa",
+    "cluster": "Gulf of Guinea & Sahel",
+    "capital": "Bamako",
+    "languages": [
+      "Bambara",
+      "French"
+    ],
+    "lat": 17.6,
+    "lng": -4,
+    "mnemonic": ""
+  },
+  {
+    "id": "BFA",
+    "name": "Burkina Faso",
+    "continent": "Africa",
+    "cluster": "Gulf of Guinea & Sahel",
+    "capital": "Ouagadougou",
+    "languages": [
+      "French"
+    ],
+    "lat": 12.2,
+    "lng": -1.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "NER",
+    "name": "Niger",
+    "continent": "Africa",
+    "cluster": "Gulf of Guinea & Sahel",
+    "capital": "Niamey",
+    "languages": [
+      "Hausa",
+      "French"
+    ],
+    "lat": 17.6,
+    "lng": 8.1,
+    "mnemonic": ""
+  },
+  {
+    "id": "GHA",
+    "name": "Ghana",
+    "continent": "Africa",
+    "cluster": "Gulf of Guinea & Sahel",
+    "capital": "Accra",
+    "languages": [
+      "English"
+    ],
+    "lat": 7.9,
+    "lng": -1,
+    "mnemonic": ""
+  },
+  {
+    "id": "TGO",
+    "name": "Togo",
+    "continent": "Africa",
+    "cluster": "Gulf of Guinea & Sahel",
+    "capital": "Lomé",
+    "languages": [
+      "French"
+    ],
+    "lat": 8.6,
+    "lng": 0.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "BEN",
+    "name": "Benin",
+    "continent": "Africa",
+    "cluster": "Gulf of Guinea & Sahel",
+    "capital": "Porto-Novo",
+    "languages": [
+      "French"
+    ],
+    "lat": 9.3,
+    "lng": 2.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "NGA",
+    "name": "Nigeria",
+    "continent": "Africa",
+    "cluster": "Gulf of Guinea & Sahel",
+    "capital": "Abuja",
+    "languages": [
+      "English"
+    ],
+    "lat": 9.1,
+    "lng": 8.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "TCD",
+    "name": "Chad",
+    "continent": "Africa",
+    "cluster": "Central Africa & Congo Basin",
+    "capital": "N'Djamena",
+    "languages": [
+      "French",
+      "Arabic"
+    ],
+    "lat": 15.5,
+    "lng": 18.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "CMR",
+    "name": "Cameroon",
+    "continent": "Africa",
+    "cluster": "Central Africa & Congo Basin",
+    "capital": "Yaoundé",
+    "languages": [
+      "French",
+      "English"
+    ],
+    "lat": 7.4,
+    "lng": 12.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "CAF",
+    "name": "Central African Republic",
+    "continent": "Africa",
+    "cluster": "Central Africa & Congo Basin",
+    "capital": "Bangui",
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "lat": 6.6,
+    "lng": 20.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "GNQ",
+    "name": "Equatorial Guinea",
+    "continent": "Africa",
+    "cluster": "Central Africa & Congo Basin",
+    "capital": "Malabo",
+    "languages": [
+      "Spanish",
+      "French"
+    ],
+    "lat": 1.7,
+    "lng": 10.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "GAB",
+    "name": "Gabon",
+    "continent": "Africa",
+    "cluster": "Central Africa & Congo Basin",
+    "capital": "Libreville",
+    "languages": [
+      "French"
+    ],
+    "lat": -0.8,
+    "lng": 11.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "COG",
+    "name": "Republic of the Congo",
+    "continent": "Africa",
+    "cluster": "Central Africa & Congo Basin",
+    "capital": "Brazzaville",
+    "languages": [
+      "French"
+    ],
+    "lat": -0.2,
+    "lng": 15.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "COD",
+    "name": "DR Congo",
+    "continent": "Africa",
+    "cluster": "Central Africa & Congo Basin",
+    "capital": "Kinshasa",
+    "languages": [
+      "French"
+    ],
+    "lat": -4,
+    "lng": 21.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "UGA",
+    "name": "Uganda",
+    "continent": "Africa",
+    "cluster": "East African Great Lakes",
+    "capital": "Kampala",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "lat": 1.4,
+    "lng": 32.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "KEN",
+    "name": "Kenya",
+    "continent": "Africa",
+    "cluster": "East African Great Lakes",
+    "capital": "Nairobi",
+    "languages": [
+      "Swahili",
+      "English"
+    ],
+    "lat": 0,
+    "lng": 37.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "RWA",
+    "name": "Rwanda",
+    "continent": "Africa",
+    "cluster": "East African Great Lakes",
+    "capital": "Kigali",
+    "languages": [
+      "Kinyarwanda",
+      "English",
+      "French"
+    ],
+    "lat": -1.9,
+    "lng": 29.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "BDI",
+    "name": "Burundi",
+    "continent": "Africa",
+    "cluster": "East African Great Lakes",
+    "capital": "Gitega",
+    "languages": [
+      "Kirundi",
+      "French"
+    ],
+    "lat": -3.4,
+    "lng": 29.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "TZA",
+    "name": "Tanzania",
+    "continent": "Africa",
+    "cluster": "East African Great Lakes",
+    "capital": "Dodoma",
+    "languages": [
+      "Swahili",
+      "English"
+    ],
+    "lat": -6.4,
+    "lng": 34.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "MWI",
+    "name": "Malawi",
+    "continent": "Africa",
+    "cluster": "East African Great Lakes",
+    "capital": "Lilongwe",
+    "languages": [
+      "English",
+      "Chichewa"
+    ],
+    "lat": -13.3,
+    "lng": 34.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "AGO",
+    "name": "Angola",
+    "continent": "Africa",
+    "cluster": "Southern Africa Interior",
+    "capital": "Luanda",
+    "languages": [
+      "Portuguese"
+    ],
+    "lat": -11.2,
+    "lng": 17.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "ZMB",
+    "name": "Zambia",
+    "continent": "Africa",
+    "cluster": "Southern Africa Interior",
+    "capital": "Lusaka",
+    "languages": [
+      "English"
+    ],
+    "lat": -13.1,
+    "lng": 27.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "ZWE",
+    "name": "Zimbabwe",
+    "continent": "Africa",
+    "cluster": "Southern Africa Interior",
+    "capital": "Harare",
+    "languages": [
+      "English",
+      "Shona"
+    ],
+    "lat": -19,
+    "lng": 29.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "BWA",
+    "name": "Botswana",
+    "continent": "Africa",
+    "cluster": "Southern Africa Interior",
+    "capital": "Gaborone",
+    "languages": [
+      "English",
+      "Tswana"
+    ],
+    "lat": -22.3,
+    "lng": 24.7,
+    "mnemonic": ""
+  },
+  {
+    "id": "NAM",
+    "name": "Namibia",
+    "continent": "Africa",
+    "cluster": "Southern Africa Interior",
+    "capital": "Windhoek",
+    "languages": [
+      "English"
+    ],
+    "lat": -22.9,
+    "lng": 18.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "ZAF",
+    "name": "South Africa",
+    "continent": "Africa",
+    "cluster": "Southern Tip & Indian Ocean",
+    "capital": "Pretoria",
+    "languages": [
+      "English",
+      "Zulu",
+      "Afrikaans"
+    ],
+    "lat": -30.6,
+    "lng": 22.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "LSO",
+    "name": "Lesotho",
+    "continent": "Africa",
+    "cluster": "Southern Tip & Indian Ocean",
+    "capital": "Maseru",
+    "languages": [
+      "Sesotho",
+      "English"
+    ],
+    "lat": -29.6,
+    "lng": 28.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "SWZ",
+    "name": "Eswatini",
+    "continent": "Africa",
+    "cluster": "Southern Tip & Indian Ocean",
+    "capital": "Mbabane",
+    "languages": [
+      "Swazi",
+      "English"
+    ],
+    "lat": -26.5,
+    "lng": 31.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "MOZ",
+    "name": "Mozambique",
+    "continent": "Africa",
+    "cluster": "Southern Tip & Indian Ocean",
+    "capital": "Maputo",
+    "languages": [
+      "Portuguese"
+    ],
+    "lat": -18.7,
+    "lng": 35.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "MDG",
+    "name": "Madagascar",
+    "continent": "Africa",
+    "cluster": "Southern Tip & Indian Ocean",
+    "capital": "Antananarivo",
+    "languages": [
+      "Malagasy",
+      "French"
+    ],
+    "lat": -18.8,
+    "lng": 46.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "CAN",
+    "name": "Canada",
+    "continent": "North America",
+    "cluster": "North America & Atlantic",
+    "capital": "Ottawa",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "lat": 56.1,
+    "lng": -106.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "USA",
+    "name": "United States",
+    "continent": "North America",
+    "cluster": "North America & Atlantic",
+    "capital": "Washington, D.C.",
+    "languages": [
+      "English"
+    ],
+    "lat": 39.8,
+    "lng": -98.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "MEX",
+    "name": "Mexico",
+    "continent": "North America",
+    "cluster": "North America & Atlantic",
+    "capital": "Mexico City",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 23.6,
+    "lng": -102.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "GRL",
+    "name": "Greenland",
+    "continent": "North America",
+    "cluster": "North America & Atlantic",
+    "capital": "Nuuk",
+    "languages": [
+      "Greenlandic"
+    ],
+    "lat": 71.7,
+    "lng": -42.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "BHS",
+    "name": "Bahamas",
+    "continent": "North America",
+    "cluster": "North America & Atlantic",
+    "capital": "Nassau",
+    "languages": [
+      "English"
+    ],
+    "lat": 25,
+    "lng": -77.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "BLZ",
+    "name": "Belize",
+    "continent": "North America",
+    "cluster": "Central America",
+    "capital": "Belmopan",
+    "languages": [
+      "English"
+    ],
+    "lat": 17.2,
+    "lng": -88.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "GTM",
+    "name": "Guatemala",
+    "continent": "North America",
+    "cluster": "Central America",
+    "capital": "Guatemala City",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 15.8,
+    "lng": -90.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "HND",
+    "name": "Honduras",
+    "continent": "North America",
+    "cluster": "Central America",
+    "capital": "Tegucigalpa",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 15.2,
+    "lng": -86.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "SLV",
+    "name": "El Salvador",
+    "continent": "North America",
+    "cluster": "Central America",
+    "capital": "San Salvador",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 13.8,
+    "lng": -88.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "NIC",
+    "name": "Nicaragua",
+    "continent": "North America",
+    "cluster": "Central America",
+    "capital": "Managua",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 12.9,
+    "lng": -85.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "CRI",
+    "name": "Costa Rica",
+    "continent": "North America",
+    "cluster": "Central America",
+    "capital": "San José",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 9.7,
+    "lng": -83.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "PAN",
+    "name": "Panama",
+    "continent": "North America",
+    "cluster": "Central America",
+    "capital": "Panama City",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 8.5,
+    "lng": -80.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "CUB",
+    "name": "Cuba",
+    "continent": "North America",
+    "cluster": "Caribbean Islands",
+    "capital": "Havana",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 21.5,
+    "lng": -77.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "JAM",
+    "name": "Jamaica",
+    "continent": "North America",
+    "cluster": "Caribbean Islands",
+    "capital": "Kingston",
+    "languages": [
+      "English"
+    ],
+    "lat": 18.1,
+    "lng": -77.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "HTI",
+    "name": "Haiti",
+    "continent": "North America",
+    "cluster": "Caribbean Islands",
+    "capital": "Port-au-Prince",
+    "languages": [
+      "French",
+      "Haitian Creole"
+    ],
+    "lat": 19,
+    "lng": -72.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "DOM",
+    "name": "Dominican Republic",
+    "continent": "North America",
+    "cluster": "Caribbean Islands",
+    "capital": "Santo Domingo",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 18.7,
+    "lng": -70.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "PRI",
+    "name": "Puerto Rico",
+    "continent": "North America",
+    "cluster": "Caribbean Islands",
+    "capital": "San Juan",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "lat": 18.2,
+    "lng": -66.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "TTO",
+    "name": "Trinidad and Tobago",
+    "continent": "North America",
+    "cluster": "Caribbean Islands",
+    "capital": "Port of Spain",
+    "languages": [
+      "English"
+    ],
+    "lat": 10.7,
+    "lng": -61.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "COL",
+    "name": "Colombia",
+    "continent": "South America",
+    "cluster": "Andean & Northern Rim",
+    "capital": "Bogotá",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 4.6,
+    "lng": -74.3,
+    "mnemonic": ""
+  },
+  {
+    "id": "VEN",
+    "name": "Venezuela",
+    "continent": "South America",
+    "cluster": "Andean & Northern Rim",
+    "capital": "Caracas",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": 6.4,
+    "lng": -66.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "GUY",
+    "name": "Guyana",
+    "continent": "South America",
+    "cluster": "Andean & Northern Rim",
+    "capital": "Georgetown",
+    "languages": [
+      "English"
+    ],
+    "lat": 4.9,
+    "lng": -58.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "SUR",
+    "name": "Suriname",
+    "continent": "South America",
+    "cluster": "Andean & Northern Rim",
+    "capital": "Paramaribo",
+    "languages": [
+      "Dutch"
+    ],
+    "lat": 3.9,
+    "lng": -56,
+    "mnemonic": ""
+  },
+  {
+    "id": "ECU",
+    "name": "Ecuador",
+    "continent": "South America",
+    "cluster": "Andean & Northern Rim",
+    "capital": "Quito",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": -1.8,
+    "lng": -78.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "PER",
+    "name": "Peru",
+    "continent": "South America",
+    "cluster": "Andean & Northern Rim",
+    "capital": "Lima",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": -9.2,
+    "lng": -75,
+    "mnemonic": ""
+  },
+  {
+    "id": "BRA",
+    "name": "Brazil",
+    "continent": "South America",
+    "cluster": "Southern Cone & Brazil",
+    "capital": "Brasília",
+    "languages": [
+      "Portuguese"
+    ],
+    "lat": -14.2,
+    "lng": -51.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "BOL",
+    "name": "Bolivia",
+    "continent": "South America",
+    "cluster": "Southern Cone & Brazil",
+    "capital": "Sucre",
+    "languages": [
+      "Spanish",
+      "Quechua"
+    ],
+    "lat": -16.3,
+    "lng": -63.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "PRY",
+    "name": "Paraguay",
+    "continent": "South America",
+    "cluster": "Southern Cone & Brazil",
+    "capital": "Asunción",
+    "languages": [
+      "Spanish",
+      "Guarani"
+    ],
+    "lat": -23.4,
+    "lng": -58.4,
+    "mnemonic": ""
+  },
+  {
+    "id": "URY",
+    "name": "Uruguay",
+    "continent": "South America",
+    "cluster": "Southern Cone & Brazil",
+    "capital": "Montevideo",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": -32.5,
+    "lng": -55.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "ARG",
+    "name": "Argentina",
+    "continent": "South America",
+    "cluster": "Southern Cone & Brazil",
+    "capital": "Buenos Aires",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": -38.4,
+    "lng": -63.6,
+    "mnemonic": ""
+  },
+  {
+    "id": "CHL",
+    "name": "Chile",
+    "continent": "South America",
+    "cluster": "Southern Cone & Brazil",
+    "capital": "Santiago",
+    "languages": [
+      "Spanish"
+    ],
+    "lat": -35.7,
+    "lng": -71.5,
+    "mnemonic": ""
+  },
+  {
+    "id": "AUS",
+    "name": "Australia",
+    "continent": "Oceania",
+    "cluster": "Australasia & Melanesia",
+    "capital": "Canberra",
+    "languages": [
+      "English"
+    ],
+    "lat": -25.3,
+    "lng": 133.8,
+    "mnemonic": ""
+  },
+  {
+    "id": "NZL",
+    "name": "New Zealand",
+    "continent": "Oceania",
+    "cluster": "Australasia & Melanesia",
+    "capital": "Wellington",
+    "languages": [
+      "English",
+      "Māori"
+    ],
+    "lat": -40.9,
+    "lng": 174.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "PNG",
+    "name": "Papua New Guinea",
+    "continent": "Oceania",
+    "cluster": "Australasia & Melanesia",
+    "capital": "Port Moresby",
+    "languages": [
+      "English",
+      "Tok Pisin"
+    ],
+    "lat": -6.3,
+    "lng": 143.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "SLB",
+    "name": "Solomon Islands",
+    "continent": "Oceania",
+    "cluster": "Australasia & Melanesia",
+    "capital": "Honiara",
+    "languages": [
+      "English"
+    ],
+    "lat": -9.6,
+    "lng": 160.2,
+    "mnemonic": ""
+  },
+  {
+    "id": "VUT",
+    "name": "Vanuatu",
+    "continent": "Oceania",
+    "cluster": "Australasia & Melanesia",
+    "capital": "Port Vila",
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "lat": -15.4,
+    "lng": 166.9,
+    "mnemonic": ""
+  },
+  {
+    "id": "FJI",
+    "name": "Fiji",
+    "continent": "Oceania",
+    "cluster": "Australasia & Melanesia",
+    "capital": "Suva",
+    "languages": [
+      "English",
+      "Fijian"
+    ],
+    "lat": -17.7,
+    "lng": 178.1,
+    "mnemonic": ""
+  },
+  {
+    "id": "NCL",
+    "name": "New Caledonia",
+    "continent": "Oceania",
+    "cluster": "Australasia & Melanesia",
+    "capital": "Nouméa",
+    "languages": [
+      "French"
+    ],
+    "lat": -21.1,
+    "lng": 165.6,
+    "mnemonic": ""
+  }
+]
