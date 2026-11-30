@@ -81,9 +81,8 @@ export default function App() {
   });
 
   const wrongFlashTimer = useRef<number | null>(null);
-  const followUpTimer = useRef<number | null>(null);
 
-  // Load countries_data.json + localStorage mnemonics on mount
+  // Load countries_data.json + localStorage/IndexedDB mnemonics on mount
   useEffect(() => {
     let active = true;
     loadCountriesDataset().then((loaded) => {
@@ -133,10 +132,6 @@ export default function App() {
     if (wrongFlashTimer.current !== null) {
       window.clearTimeout(wrongFlashTimer.current);
       wrongFlashTimer.current = null;
-    }
-    if (followUpTimer.current !== null) {
-      window.clearTimeout(followUpTimer.current);
-      followUpTimer.current = null;
     }
   };
 
@@ -311,7 +306,7 @@ export default function App() {
     advanceAfterCountryAnswered(currentCountry, isCorrect, 1);
   };
 
-  // Follow-up: Capital
+  // Follow-up: Capital (waits for user to actively press Next)
   const handleSelectCapitalChoice = (capital: string) => {
     if (step !== 'capital' || capitalOutcome !== 'pending' || !currentCountry) {
       return;
@@ -320,24 +315,27 @@ export default function App() {
     setSelectedChoice(capital);
     setCapitalOutcome(isCorrect ? 'correct' : 'wrong');
     if (isCorrect) setScore((s) => s + 1);
-
-    followUpTimer.current = window.setTimeout(() => {
-      setSelectedChoice(null);
-      if (config.depth === 'all-in-one') {
-        setStep('language');
-      } else {
-        recordResultAndReveal(
-          currentCountry,
-          countryOutcome === 'correct',
-          attemptsUsed,
-          isCorrect,
-          undefined
-        );
-      }
-    }, 650);
   };
 
-  // Follow-up: Language
+  const handleAdvanceAfterCapital = () => {
+    if (step !== 'capital' || capitalOutcome === 'pending' || !currentCountry) {
+      return;
+    }
+    setSelectedChoice(null);
+    if (config.depth === 'all-in-one') {
+      setStep('language');
+    } else {
+      recordResultAndReveal(
+        currentCountry,
+        countryOutcome === 'correct',
+        attemptsUsed,
+        capitalOutcome === 'correct',
+        undefined
+      );
+    }
+  };
+
+  // Follow-up: Language (waits for user to actively press Next)
   const handleSelectLanguageChoice = (language: string) => {
     if (
       step !== 'language' ||
@@ -351,17 +349,24 @@ export default function App() {
     setSelectedChoice(language);
     setLanguageOutcome(isCorrect ? 'correct' : 'wrong');
     if (isCorrect) setScore((s) => s + 1);
+  };
 
-    followUpTimer.current = window.setTimeout(() => {
-      setSelectedChoice(null);
-      recordResultAndReveal(
-        currentCountry,
-        countryOutcome === 'correct',
-        attemptsUsed,
-        config.depth === 'all-in-one' ? capitalOutcome === 'correct' : undefined,
-        isCorrect
-      );
-    }, 650);
+  const handleAdvanceAfterLanguage = () => {
+    if (
+      step !== 'language' ||
+      languageOutcome === 'pending' ||
+      !currentCountry
+    ) {
+      return;
+    }
+    setSelectedChoice(null);
+    recordResultAndReveal(
+      currentCountry,
+      countryOutcome === 'correct',
+      attemptsUsed,
+      config.depth === 'all-in-one' ? capitalOutcome === 'correct' : undefined,
+      languageOutcome === 'correct'
+    );
   };
 
   const handleNextQuestion = () => {
@@ -457,7 +462,9 @@ export default function App() {
           onToggleHint={() => setHintVisible((v) => !v)}
           onSelectCountryChoice={handleSelectCountryChoice}
           onSelectCapitalChoice={handleSelectCapitalChoice}
+          onAdvanceAfterCapital={handleAdvanceAfterCapital}
           onSelectLanguageChoice={handleSelectLanguageChoice}
+          onAdvanceAfterLanguage={handleAdvanceAfterLanguage}
           onNext={handleNextQuestion}
           onRecenter={() => {
             if (mysteryCountryId && currentCountry) {

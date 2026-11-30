@@ -30,7 +30,9 @@ interface QuizHUDProps {
   onToggleHint: () => void;
   onSelectCountryChoice: (country: CountryEntry) => void;
   onSelectCapitalChoice: (capital: string) => void;
+  onAdvanceAfterCapital: () => void;
   onSelectLanguageChoice: (language: string) => void;
+  onAdvanceAfterLanguage: () => void;
   onNext: () => void;
   onRecenter: () => void;
   onExit: () => void;
@@ -57,7 +59,9 @@ export function QuizHUD({
   onToggleHint,
   onSelectCountryChoice,
   onSelectCapitalChoice,
+  onAdvanceAfterCapital,
   onSelectLanguageChoice,
+  onAdvanceAfterLanguage,
   onNext,
   onRecenter,
   onExit,
@@ -257,6 +261,46 @@ export function QuizHUD({
                 );
               })}
             </div>
+
+            {capitalOutcome !== 'pending' && (
+              <div className="space-y-2.5 pt-1">
+                <div
+                  className={`flex items-center gap-2 rounded-xl px-3 py-2 text-xs font-semibold ${
+                    capitalOutcome === 'correct'
+                      ? 'bg-emerald-500/15 text-emerald-200 border border-emerald-400/35'
+                      : 'bg-rose-500/15 text-rose-200 border border-rose-400/35'
+                  }`}
+                >
+                  {capitalOutcome === 'correct' ? (
+                    <>
+                      <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span>Correct! {currentCountry.capital}</span>
+                    </>
+                  ) : (
+                    <>
+                      <XCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span>
+                        Incorrect — Capital is {currentCountry.capital}
+                      </span>
+                    </>
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={onAdvanceAfterCapital}
+                  className="flex w-full items-center justify-center gap-2 rounded-2xl bg-sky-400 px-4 py-3.5 text-base font-bold text-slate-950 active:scale-[0.99] transition"
+                  style={{ minBlockSize: '52px' }}
+                >
+                  <span>
+                    {config.depth === 'all-in-one'
+                      ? 'Next: Language'
+                      : 'Next'}
+                  </span>
+                  <ArrowRight className="h-5 w-5" aria-hidden="true" />
+                </button>
+              </div>
+            )}
           </div>
         )}
 
@@ -306,6 +350,45 @@ export function QuizHUD({
                 );
               })}
             </div>
+
+            {languageOutcome !== 'pending' && (
+              <div className="space-y-2.5 pt-1">
+                <div
+                  className={`flex items-center gap-2 rounded-xl px-3 py-2 text-xs font-semibold ${
+                    languageOutcome === 'correct'
+                      ? 'bg-emerald-500/15 text-emerald-200 border border-emerald-400/35'
+                      : 'bg-rose-500/15 text-rose-200 border border-rose-400/35'
+                  }`}
+                >
+                  {languageOutcome === 'correct' ? (
+                    <>
+                      <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span>
+                        Correct! {formatLanguageLabel(currentCountry.languages)}
+                      </span>
+                    </>
+                  ) : (
+                    <>
+                      <XCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span>
+                        Incorrect — Primary language:{' '}
+                        {formatLanguageLabel(currentCountry.languages)}
+                      </span>
+                    </>
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={onAdvanceAfterLanguage}
+                  className="flex w-full items-center justify-center gap-2 rounded-2xl bg-sky-400 px-4 py-3.5 text-base font-bold text-slate-950 active:scale-[0.99] transition"
+                  style={{ minBlockSize: '52px' }}
+                >
+                  <span>Next</span>
+                  <ArrowRight className="h-5 w-5" aria-hidden="true" />
+                </button>
+              </div>
+            )}
           </div>
         )}
 
